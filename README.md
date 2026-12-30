@@ -19,7 +19,7 @@ systems, so I am used to seeing how software behaves on real sites.
 | **[Job Pilot (iJOMS)](https://github.com/madebymarko/ijoms)**<br>[Live demo](https://ijoms.vercel.app) | Job management for field-service teams: several companies, five roles, SLA escalation and an audit log | Django REST, PostgreSQL, Next.js |
 | **[ZDS Service](https://github.com/madebymarko/zds-service)** | Fault reporting and dispatch for a security installation company: installable phone app, live updates, push notifications and an optional AI chatbot | FastAPI, PostgreSQL, React, Docker |
 | **[TripAI](https://github.com/madebymarko/TripAI)** | Logistics records, reports and demonstration forecasts. My final-year project | Django, pandas, scikit-learn, Docker |
-| **[School Finance](https://github.com/madebymarko/school-finance)** | Fee management that reads bank slips with OCR and has a person verify each payment | Next.js, TypeScript, Prisma, Tesseract.js |
+| **[School Finance](https://github.com/madebymarko/school-finance)**<br>[Live demo](https://school-finance-nu.vercel.app) | Fee management that reads bank slips with OCR and has a person verify each payment | Next.js, TypeScript, Prisma, Tesseract.js |
 | **[Solar Ledger](https://github.com/madebymarko/solar-ledger)**<br>[Live demo](https://solar-ledger1.vercel.app) | Prototype that bills tenants for shared solar power under three kinds of tariff | Next.js, TypeScript |
 | **[SchoolERP](https://github.com/madebymarko/codepoint-school-erp)**<br>[Live demo](https://codepoint-school-erp.vercel.app) | Read-only demo of a school system with eight modules and twelve roles | Next.js, Prisma, PostgreSQL |
 
