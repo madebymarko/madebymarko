@@ -1,12 +1,9 @@
 # Mark Magweregwede
 
-Software developer working mainly in Python, with a BSc Honours in Computer Science from the University of
-Zimbabwe and an AWS Developer Associate certification. I build web applications and APIs, and deploy them to
+Software developer working mainly in Python. I build web applications and APIs, and deploy them to
 the cloud.
 
-I am currently a researcher in software, AI and data systems with the DHAIOH unit at the University of Venda,
-working on digital health tools for the mining sector. Before that I worked on networks and connected security
-systems, so I am used to seeing how software behaves on real sites.
+I am currently a researcher in software, AI and data systemS. Before that I worked on networks and remotely managed systems.
 
 📍 Harare, Zimbabwe / Johannesburg, South Africa
 
@@ -41,7 +38,7 @@ imperfect data.
 ## Working together
 
 I am open to software, backend, data and cloud roles. To contribute to a project, please open an issue first
-so we can agree the work. My own projects are source-available for noncommercial use; commercial use needs my
+so we can agree on the work. My own projects are source-available for noncommercial use; commercial use needs my
 agreement.
 
 ## Tech stack
